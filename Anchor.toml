@@ -1,0 +1,12 @@
+[programs.localnet]
+habit_tracker = "5LUTNxDrGRDwzUPxwrrB93Qb3qpGWaLHGsSvcpAGw1X6"
+
+[programs.devnet]
+habit_tracker = "5LUTNxDrGRDwzUPxwrrB93Qb3qpGWaLHGsSvcpAGw1X6"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "/Users/dgao/.config/solana/id.json"
